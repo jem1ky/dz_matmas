@@ -1,0 +1,10 @@
+EMAIL_FORMAT = "Email: Получена новость [{}]: {}"
+SMS_FORMAT = "SMS: Новое сообщение [{}]: {}"
+PUSH_FORMAT = "Push-уведомление [{}]: {}"
+
+SUBSCRIBER_ADDED = "Подписчик {} успешно добавлен."
+SUBSCRIBER_REMOVED = "Подписчик {} успешно удален."
+NO_SUBSCRIBERS = "Нет активных подписчиков."
+INVALID_SUBSCRIBER = "Подписчик не найден."
+NEWS_AGENCY_CREATED = "Новостное агентство создано."
+SUBSCRIBER_CREATED = "Создан подписчик {} с интересами: {}"
